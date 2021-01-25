@@ -1,0 +1,1 @@
+Meus estudos sobre agile e SCRUM e potenciais aplicações ao projeto Ateliê.
