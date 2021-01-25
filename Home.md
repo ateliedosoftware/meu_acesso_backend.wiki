@@ -1,1 +1,2 @@
-Welcome to the meu_acesso_backend wiki!
+# Projeto Ateliê
+O Projeto Ateliê do Software oferece aos estudantes um espaço de experiências reais de trabalho na área de formação, fortemente pautado nas atividades de análise, projeto, codificação, pesquisa e aplicação de tecnologias mundialmente reconhecidas. Em contrapartida, o projeto tem como objetivo a criação de soluções de valor para o IFRS – Campus Sertão, visando otimizar rotinas e processos dos diversos setores que compõem a instituição.
